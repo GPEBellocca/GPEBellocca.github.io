@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FARS | Gian Pietro Enzo Bellocca</title>
+  <meta name="description" content="Gian Pietro Enzo Bellocca, Economist at the European Commission. Econometrics, macroeconomics, climate and energy.">
+  <link rel="icon" href="assets/img/profile.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="inner">
+    <a class="brand" href="index.html">Gian Pietro Enzo Bellocca</a>
+    <nav>
+      <a href="index.html">About</a>
+      <a href="research.html">Research</a>
+      <a href="data.html">Data</a>
+      <a href="fars.html" class="active">FARS</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="cv.html">CV</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="fars-header">
+    <img src="https://raw.githubusercontent.com/GPEBellocca/FARS/main/man/figures/logo.png" alt="FARS logo">
+    <div>
+      <h1 class="page-title">FARS</h1>
+      <p class="page-subtitle" style="margin:0">Factor-Augmented Regression Scenarios in R</p>
+      <a class="btn" href="https://arxiv.org/abs/2507.10679">Paper (arXiv)</a>
+      <a class="btn" href="https://CRAN.R-project.org/package=FARS">CRAN</a>
+      <a class="btn" href="https://github.com/GPEBellocca/FARS">GitHub</a>
+    </div>
+  </div>
+
+  <h2>Overview</h2>
+  <p><code>FARS</code> provides a comprehensive framework in R for modelling and forecasting economic scenarios based on <b>multi-level dynamic factor models</b> (ML-DFMs) and <b>factor-augmented quantile regressions</b> (FA-QRs). It is designed for macroeconomic and financial time series, and also allows the construction of risk measures and the design of stressed scenarios.</p>
+
+  <p>With <code>FARS</code> you can:</p>
+  <ol>
+    <li>Extract global and group-specific factors using a flexible multi-level factor structure.</li>
+    <li>Compute asymptotically valid confidence regions for the estimated factors, accounting for uncertainty in the factor loadings.</li>
+    <li>Estimate factor-augmented quantile regressions, together with their standard errors.</li>
+    <li>Recover full predictive conditional densities from the estimated quantiles.</li>
+    <li>Obtain risk measures based on extreme quantiles of the conditional densities.</li>
+    <li>Estimate the conditional density and its extreme quantiles when the factors are stressed.</li>
+  </ol>
+
+  <h2>Installation</h2>
+  <p>Released version from CRAN:</p>
+  <pre><code>install.packages("FARS")</code></pre>
+  <p>Development version from GitHub:</p>
+  <pre><code>devtools::install_github("GPEBellocca/FARS")</code></pre>
+
+  <h2>Getting started</h2>
+  <p>The best place to start is the <a href="https://arxiv.org/abs/2507.10679">package vignette</a>, which explains the methodology and walks through the full workflow in two applications:</p>
+  <ul>
+    <li><b>Inflation in Europe</b>: extracting factors, estimating conditional densities and building stressed scenarios.</li>
+    <li><b>Growth-at-risk in the United States</b>: replicating González-Rivera, Rodríguez-Caballero and Ruiz (2024), <em>Expecting the unexpected: Stressed scenarios for economic growth</em>, Journal of Applied Econometrics, 39(5), 926–942.</li>
+  </ul>
+
+  <h2>Citation</h2>
+  <p>If you use <code>FARS</code> in your research, please cite:</p>
+  <div class="cite-box">Bellocca, G. P., Garrón, I., Rodríguez-Caballero, C. V., &amp; Ruiz, E. (2026). FARS: Factor Augmented Regression Scenarios in R. <em>arXiv preprint</em> arXiv:2507.10679.</div>
+
+  <h2>Authors</h2>
+  <p><b>Gian Pietro Bellocca</b> (maintainer), Ignacio Garrón, C. Vladimir Rodríguez-Caballero, Esther Ruiz.</p>
+  <p>Bug reports and suggestions are welcome on the <a href="https://github.com/GPEBellocca/FARS/issues">GitHub issue tracker</a>.</p>
+</main>
+
+<footer>© 2026 Gian Pietro Enzo Bellocca</footer>
+
+</body>
+</html>
